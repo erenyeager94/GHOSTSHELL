@@ -1,14 +1,5 @@
 <?php
-/* =====================================================================
-   CORE::EDITOR  (server version)
-   Put this file in any folder on your server and open it in a browser:
-       https://your-site.com/editor.php
-   It starts in the folder where this file is, and you can go UP to
-   see the rest of the server. ZIP files open like folders.
 
-   PASSWORD: empty = no login. To protect it, write a password below,
-   for example:  $PASSWORD = 'MySecret123';
-   ===================================================================== */
 
 $PASSWORD = '';
 $ROOT     = '';   // empty = whole server. To limit access, put a folder path, e.g. '/home/user'
